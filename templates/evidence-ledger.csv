@@ -1,0 +1,2 @@
+candidate_id,claim_id,question,claim_type,cohort_or_simulation,eligibility,temporal_anchor,comparator,effect_metric,uncertainty,validation_scope,failure_code,alternative_explanation,source_reference,decision,decision_reason,next_test,stop_rule,public_release_status
+

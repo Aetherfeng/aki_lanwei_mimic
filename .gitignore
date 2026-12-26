@@ -1,0 +1,10 @@
+# Default deny: only explicitly reviewed public artifacts should be staged.
+*
+!/.gitignore
+!/README.md
+!/research/
+!/research/01-evidence-protocol.md
+!/research/02-observation-process-shift.md
+!/templates/
+!/templates/evidence-ledger.csv
+

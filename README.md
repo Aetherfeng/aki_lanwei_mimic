@@ -15,3 +15,5 @@ Status: exploratory research notebook, initialized 2026-12-26. This repository c
 
 The research hypotheses are provisional; no clinical performance or novelty claim is made here. Reassess before posting any analysis and retain all negative results. Follow the applicable data-access agreements; in particular see [PhysioNet guidance on MIMIC data and online services](https://physionet.org/news/post/llm-responsible-use/). Do not upload patient-level data, text, derived restricted data, secrets, or unreviewed clinical results. This project is not a clinical decision support system.
 
+
+- [2026-12-26: phenotype stability vs predictive utility benchmark design](research/03-phenotype-stability-utility.md)

@@ -9,3 +9,8 @@
 !/templates/evidence-ledger.csv
 
 !/research/03-phenotype-stability-utility.md
+
+!/experiments/
+!/experiments/h02/
+!/experiments/h02/benchmark.py
+!/experiments/h02/protocol.md

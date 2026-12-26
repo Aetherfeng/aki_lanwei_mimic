@@ -23,3 +23,7 @@
 !/experiments/h02/v01_results/seed_metrics.csv
 !/experiments/h02/v01_results/seed_stability.csv
 !/research/04-round2-collision-audit.md
+
+!/experiments/h01/
+!/experiments/h01/benchmark.py
+!/experiments/h01/protocol.md

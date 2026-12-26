@@ -17,3 +17,6 @@ The research hypotheses are provisional; no clinical performance or novelty clai
 
 
 - [2026-12-26: phenotype stability vs predictive utility benchmark design](research/03-phenotype-stability-utility.md)
+
+- [H02 synthetic-only benchmark and completed pilot](experiments/h02/results.md)
+- [Round 2 literature collision update](research/04-round2-collision-audit.md)

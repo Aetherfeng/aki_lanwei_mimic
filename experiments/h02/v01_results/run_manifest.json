@@ -1,0 +1,50 @@
+{
+  "synthetic_only": true,
+  "smoke": false,
+  "seeds": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111
+  ],
+  "n_train": 2200,
+  "n_test_each_shift": 1600,
+  "regimes": [
+    "continuous",
+    "discrete",
+    "nuisance"
+  ],
+  "shifts": [
+    "iid",
+    "prevalence",
+    "measurement",
+    "risk_mechanism"
+  ],
+  "models": [
+    "A_base",
+    "B_continuous",
+    "C_hard",
+    "C_soft",
+    "D_continuous_hard",
+    "E_continuous_soft",
+    "F_flexible",
+    "G_flexible_hard",
+    "oracle"
+  ],
+  "versions": {
+    "python": "3.11.16",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1"
+  },
+  "record_count": 1296,
+  "checks": "deterministic generation, measurement shift preserves simulated latent outcome; shared test denominator; output shape passed"
+}

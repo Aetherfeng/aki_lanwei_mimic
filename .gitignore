@@ -14,3 +14,12 @@
 !/experiments/h02/
 !/experiments/h02/benchmark.py
 !/experiments/h02/protocol.md
+!/experiments/h02/results.md
+!/experiments/h02/v01_results/
+!/experiments/h02/v01_results/run_manifest.json
+!/experiments/h02/v01_results/metrics_summary.csv
+!/experiments/h02/v01_results/paired_contrasts.csv
+!/experiments/h02/v01_results/stability_summary.csv
+!/experiments/h02/v01_results/seed_metrics.csv
+!/experiments/h02/v01_results/seed_stability.csv
+!/research/04-round2-collision-audit.md

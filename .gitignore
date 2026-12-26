@@ -36,3 +36,6 @@
 !/experiments/h01/v01_results/seed_metrics.csv
 !/experiments/h01/v01_results/world_rates.csv
 !/HANDOFF.md
+
+!/research/05-order-uncertainty-audit.md
+!/research/order_bounds.py

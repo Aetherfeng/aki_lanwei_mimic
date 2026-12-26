@@ -21,3 +21,5 @@ Choose one concrete conference-worthy contribution by checking near-neighbor lit
 
 The local-only project evidence ledger should remain available in the authorized original workspace for researcher review, not in this public repository.
 
+## Stage 4 (2026-12-27)
+See research/05-order-uncertainty-audit.md: direct prior work already addresses organ dysfunction order and recognizes measurement-frequency bias. Do not repeat that claim. A narrower candidate is the same-person monitoring perturbation and order-uncertainty audit, pending actual extraction feasibility. `python -B research/order_bounds.py` verifies the elementary binary-allocation risk-difference diagnostic by exhaustive enumeration, without clinical data. No clinical audit has yet run.

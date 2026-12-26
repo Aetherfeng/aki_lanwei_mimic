@@ -27,3 +27,12 @@
 !/experiments/h01/
 !/experiments/h01/benchmark.py
 !/experiments/h01/protocol.md
+!/experiments/h01/results.md
+!/experiments/h01/v01_results/
+!/experiments/h01/v01_results/run_manifest.json
+!/experiments/h01/v01_results/metrics_summary.csv
+!/experiments/h01/v01_results/factorial_contrasts.csv
+!/experiments/h01/v01_results/incidence_summary.csv
+!/experiments/h01/v01_results/seed_metrics.csv
+!/experiments/h01/v01_results/world_rates.csv
+!/HANDOFF.md

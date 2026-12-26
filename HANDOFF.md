@@ -1,0 +1,23 @@
+# Research restart / 可交接研究状态
+
+Updated 2026-12-26. This public notebook contains only public research designs, synthetic code and simulation summaries. The private evidence ledger and original clinical material are intentionally not tracked. Do not perform a blanket repository add or distribute restricted material.
+
+## Read in order
+1. README and research/01-evidence-protocol.md: two-track research workflow and stop rules.
+2. research/03-phenotype-stability-utility.md and experiments/h02/results.md: completed synthetic phenotype benchmark. Frozen implementation protocol commit 761e10e; reported output commit d67a53a. This is an explanatory benchmark, not an accepted publication claim.
+3. experiments/h01/protocol.md and experiments/h01/results.md: completed synthetic crossed treatment/monitoring-policy audit. Frozen implementation protocol commit 7214457.
+4. research/04-round2-collision-audit.md: reuse rather than duplicate existing temporal leakage tools.
+
+## Reproduce without protected data
+Use Python 3.11, NumPy 2.4.6, SciPy 1.17.1, scikit-learn 1.9.1, threadpoolctl (versions from manifests). From an authorized checkout:
+```
+python -B experiments/h02/benchmark.py --out experiments/h02/reproduced_run
+python -B experiments/h01/benchmark.py --out experiments/h01/reproduced_run
+```
+The output path must not already exist. The outputs included in Git are aggregate synthetic metrics, and reproduce from the scripts without accessing any ICU database. Review manifests, compare outputs and confirm paired control invariants. Check the current HEAD and latest committed results before beginning new work; do not run the same experiment again just to expend usage.
+
+## Next decision
+Choose one concrete conference-worthy contribution by checking near-neighbor literature and actual differentiating value. H02 and H01 demonstrations alone are not enough to claim novelty. A promising follow-up is paired, genuinely independent evaluation of prediction representations (including both continuous covariates and cluster labels) and explicit adjudication of outcome/availability definitions. Any actual clinical reanalysis must take place only in a data-use-compliant authorized environment; share no restricted records, and verify the legal and institutional permission to disclose any real clinical aggregate result. If a small technical innovation does not survive a strong comparator or literature screen, archive the counterexample and pivot; do not mine endpoints or publish redundant studies.
+
+The local-only project evidence ledger should remain available in the authorized original workspace for researcher review, not in this public repository.
+

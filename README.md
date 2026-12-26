@@ -20,3 +20,6 @@ The research hypotheses are provisional; no clinical performance or novelty clai
 
 - [H02 synthetic-only benchmark and completed pilot](experiments/h02/results.md)
 - [Round 2 literature collision update](research/04-round2-collision-audit.md)
+
+- [H01 synthetic-only paired policy experiment](experiments/h01/results.md)
+- [Research restart / handoff](HANDOFF.md)

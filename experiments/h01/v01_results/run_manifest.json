@@ -1,0 +1,63 @@
+{
+  "synthetic_only": true,
+  "smoke": false,
+  "seeds": [
+    6100,
+    6101,
+    6102,
+    6103,
+    6104,
+    6105,
+    6106,
+    6107,
+    6108,
+    6109,
+    6110,
+    6111,
+    6112,
+    6113,
+    6114,
+    6115
+  ],
+  "n_train": 3600,
+  "n_test_paired": 3000,
+  "controls": [
+    "main",
+    "zero_treatment_effect",
+    "equal_capture"
+  ],
+  "policies": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "features": [
+    "base",
+    "values",
+    "observations",
+    "combined"
+  ],
+  "world_rows": 192,
+  "metric_rows": 3072,
+  "contrasts": 252,
+  "versions": {
+    "python": "3.11.16",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1"
+  },
+  "tests": "paired identical preindex features across worlds; latent invariance to pure measurement change; zero-effect and equal-capture controls; recorded event subset of latent event"
+}

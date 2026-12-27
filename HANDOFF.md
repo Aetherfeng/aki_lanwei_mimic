@@ -23,3 +23,6 @@ The local-only project evidence ledger should remain available in the authorized
 
 ## Stage 4 (2026-12-27)
 See research/05-order-uncertainty-audit.md: direct prior work already addresses organ dysfunction order and recognizes measurement-frequency bias. Do not repeat that claim. A narrower candidate is the same-person monitoring perturbation and order-uncertainty audit, pending actual extraction feasibility. `python -B research/order_bounds.py` verifies the elementary binary-allocation risk-difference diagnostic by exhaustive enumeration, without clinical data. No clinical audit has yet run.
+
+## Local recorded-detection audit (2026-12-27)
+See research/06-detection-audit-runbook.md. The first prespecified feasibility contrast is renal–hepatic order, subject to source-definition verification. The paired deletion audit preserves the denominator and distinguishes strict-order flips from loss of detection. The unit tests use invented fixtures only; no clinical cohort has been analyzed. `cd research && python -B -m unittest -v test_detection_audit.py`.

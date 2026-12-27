@@ -39,3 +39,7 @@
 
 !/research/05-order-uncertainty-audit.md
 !/research/order_bounds.py
+
+!/research/detection_audit.py
+!/research/test_detection_audit.py
+!/research/06-detection-audit-runbook.md

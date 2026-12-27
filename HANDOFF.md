@@ -26,3 +26,6 @@ See research/05-order-uncertainty-audit.md: direct prior work already addresses 
 
 ## Local recorded-detection audit (2026-12-27)
 See research/06-detection-audit-runbook.md. The first prespecified feasibility contrast is renal–hepatic order, subject to source-definition verification. The paired deletion audit preserves the denominator and distinguishes strict-order flips from loss of detection. The unit tests use invented fixtures only; no clinical cohort has been analyzed. `cd research && python -B -m unittest -v test_detection_audit.py`.
+
+## Direct phenotype-increment quality gate
+See research/07-direct-phenotype-increment.md. Use frozen source fits and a common external denominator to compare continuous features with and without hard/soft phenotype representations. Private clinical evaluations are deliberately excluded from the public notebook.
